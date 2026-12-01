@@ -1,0 +1,37 @@
+# Local secrets & runtime locks
+secrets.local.json
+gal/runner.lock
+*.tmp
+*.log
+
+# Python & .NET build/cache artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+tools/ail/bin/
+tools/ail/obj/
+
+# Original game archives, compressed dumps & unpacked raw script binaries
+original/SALL.SNL
+original/Ruriiro_SNL_extracted.zip
+original/extracted/
+*.SNL
+*.snl
+*.bin
+*.zip
+*.7z
+*.rar
+
+# Third-party upstream reference repositories (tracked via reports/sources.json)
+references/*/
+
+# Large regenerated full-corpus dumps & bulk GalTransl job scaffolds
+# (Deterministically regenerated via tools/rebuild.py)
+data/
+analysis/pages.json
+analysis/labels.tsv
+gal/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

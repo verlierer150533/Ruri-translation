@@ -1,0 +1,32 @@
+{
+ "GalTransl": {
+  "url": "https://github.com/GalTransl/GalTransl",
+  "installed_reference": "bf4ab5deaf678befe4aeb86651b2cb75b9b36489",
+  "remote_head": "e03a6eda677ef4bc534d5b882569cf2666cec18b"
+ },
+ "LunaTranslator": {
+  "url": "https://github.com/HIllya51/LunaTranslator",
+  "installed_reference": "d6ec6a8a28d87c7a381ea86cb3de555fbbc48d96",
+  "remote_head": "1d4480f32d4eeaec02a23a4d1118d8f590d83ef3"
+ },
+ "AIL_Tools": {
+  "url": "https://github.com/crskycode/AIL_Tools",
+  "installed_reference": "ad1c43a3e40037ac635ce35eab17c33eac0b7dbe",
+  "remote_head": "ad1c43a3e40037ac635ce35eab17c33eac0b7dbe"
+ },
+ "MyVisualNovelTransTools": {
+  "url": "https://github.com/julixian/MyVisualNovelTransTools",
+  "installed_reference": "c0d33658602d02382f5f0fc90db61fe34d24ff9b",
+  "remote_head": "c0d33658602d02382f5f0fc90db61fe34d24ff9b"
+ },
+ "GARbro": {
+  "url": "https://github.com/morkt/GARbro",
+  "installed_reference": "b09ee4570ccb1daf6ac56710ee8934dc0b8baeb0",
+  "remote_head": "b09ee4570ccb1daf6ac56710ee8934dc0b8baeb0"
+ },
+ "AILSOFT": {
+  "url": "https://github.com/HOKORISAMA/AILSOFT-AIL-Engine-Tools",
+  "installed_reference": "df1eab732ae061b264c23d6b08afe34af240c16b",
+  "remote_head": "df1eab732ae061b264c23d6b08afe34af240c16b"
+ }
+}

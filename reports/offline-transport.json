@@ -1,0 +1,36 @@
+{
+ "native_model_path": "ForGal-json",
+ "fixture_records": 3,
+ "loopback_requests": [
+  {
+   "path": "/v1/chat/completions",
+   "stream": false,
+   "model": "deepseek-v4-pro",
+   "layered": false,
+   "polish": false,
+   "input_chars": 2938
+  },
+  {
+   "path": "/v1/chat/completions",
+   "stream": false,
+   "model": "deepseek-v4-pro",
+   "layered": true,
+   "polish": false,
+   "input_chars": 4543
+  },
+  {
+   "path": "/v1/chat/completions",
+   "stream": false,
+   "model": "deepseek-v4-pro",
+   "layered": true,
+   "polish": true,
+   "input_chars": 4664
+  }
+ ],
+ "resume_extra_requests": 0,
+ "external_requests": 0,
+ "budget": {
+  "unsettled_reservation_denied": true,
+  "usage_reconciled": true
+ }
+}

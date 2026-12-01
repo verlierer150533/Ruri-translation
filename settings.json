@@ -1,0 +1,31 @@
+{
+  "gal_root": "D:\\software\\GalTransl_8.6.1_win",
+  "luna_root": "D:\\software\\LunaTranslator_v7.23.3.3_x64\\LunaTranslator",
+  "draft_model": "deepseek-v4-pro",
+  "polish_model": "deepseek-v4-pro",
+  "context_model": "deepseek-v4-pro",
+  "endpoint": "https://api.deepseek.com/v1/chat/completions",
+  "workers": 1,
+  "batch_size": 12,
+  "output_cap": 4096,
+  "default_budget_usd": 0,
+  "record_balance_delta": false,
+  "currency": "USD",
+  "pricing_date": "2026-12-01",
+  "models": {
+    "deepseek-v4-pro": {
+      "context_bound": 1048576,
+      "miss": 1.32,
+      "hit": 0.044,
+      "out": 3.96,
+      "offpeak_factor": 0.5
+    },
+    "deepseek-flash": {
+      "context_bound": 1048576,
+      "miss": 0.3,
+      "hit": 0.006,
+      "out": 1.2,
+      "offpeak_factor": 0.5
+    }
+  }
+}

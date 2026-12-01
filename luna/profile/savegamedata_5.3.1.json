@@ -1,0 +1,64 @@
+[
+ [
+  "1796021263.696494_d80d4022-ff21-4912-bb3d-ab6777b16133"
+ ],
+ {
+  "1796021263.696494_d80d4022-ff21-4912-bb3d-ab6777b16133": {
+   "gamepath": "E:\\ｱｲﾙ\\瑠璃\\瑠璃.EXE",
+   "title": "真・瑠璃色の雪 ～ふりむけば隣に～",
+   "hook": [
+    [
+     30452,
+     1973339792,
+     131809,
+     0,
+     "TextOutA",
+     "HS10@0:gdi32.dll:TextOutA"
+    ]
+   ],
+   "hooksetting_private": {},
+   "needinserthookcode": [],
+   "embed_setting_private": {
+    "changefont_font": "Arial"
+   },
+   "gamejsonfile": [
+    "E:\\ｱｲﾙ\\Ruri-translation\\luna\\Ruriiro_zh.json"
+   ],
+   "textproc_follow_default": false,
+   "save_text_process_info": {
+    "rank": [
+     "_2"
+    ],
+    "postprocessconfig": {
+     "_2": {
+      "use": true,
+      "name": "HOOK_去除重复字符_AAAABBBBCCCC->ABC",
+      "args": {
+       "重复次数(若为1则自动分析去重)": 2,
+       "保持非重复字符": true
+      },
+      "argstype": {
+       "保持非重复字符": {
+        "type": "switch"
+       },
+       "重复次数(若为1则自动分析去重)": {
+        "type": "intspin",
+        "min": 1,
+        "max": 10000
+       }
+      },
+      "isHookOnly": true
+     }
+    }
+   }
+  }
+ },
+ [
+  null
+ ],
+ null,
+ {
+  "localedpath": {},
+  "imagefrom": {}
+ }
+]

@@ -1,0 +1,145 @@
+{
+ "actual": {
+  "hit": 0,
+  "miss": 0,
+  "output": 0,
+  "peak_micro": 0,
+  "hold_micro": 0,
+  "reservations": 0,
+  "unknown": 0
+ },
+ "forecast": {
+  "pilot": {
+   "layered_draft": {
+    "records": 560,
+    "blocks": 12,
+    "batches": 51,
+    "variant": "layered",
+    "phase": "draft",
+    "model": "deepseek-v4-pro",
+    "input_tokens": [
+     145856,
+     596342
+    ],
+    "output_tokens": [
+     12709,
+     64725
+    ],
+    "peak_usd": [
+     0.2429,
+     1.0435
+    ]
+   },
+   "layered_polish": {
+    "records": 560,
+    "blocks": 12,
+    "batches": 51,
+    "variant": "layered",
+    "phase": "polish",
+    "model": "deepseek-v4-pro",
+    "input_tokens": [
+     192731,
+     694014
+    ],
+    "output_tokens": [
+     12709,
+     64725
+    ],
+    "peak_usd": [
+     0.3047,
+     1.1724
+    ]
+   },
+   "baseline_draft": {
+    "records": 560,
+    "blocks": 12,
+    "batches": 51,
+    "variant": "baseline",
+    "phase": "draft",
+    "model": "deepseek-v4-pro",
+    "input_tokens": [
+     102871,
+     506798
+    ],
+    "output_tokens": [
+     12709,
+     64725
+    ],
+    "peak_usd": [
+     0.1861,
+     0.9253
+    ]
+   }
+  },
+  "full": {
+   "layered_draft": {
+    "records": 50329,
+    "blocks": 750,
+    "batches": 4544,
+    "variant": "layered",
+    "phase": "draft",
+    "model": "deepseek-v4-pro",
+    "input_tokens": [
+     13088358,
+     55720319
+    ],
+    "output_tokens": [
+     1209304,
+     5946908
+    ],
+    "peak_usd": [
+     22.0655,
+     97.1006
+    ]
+   },
+   "layered_polish": {
+    "records": 50329,
+    "blocks": 750,
+    "batches": 4544,
+    "variant": "layered",
+    "phase": "polish",
+    "model": "deepseek-v4-pro",
+    "input_tokens": [
+     21310007,
+     72848789
+    ],
+    "output_tokens": [
+     1209304,
+     5946908
+    ],
+    "peak_usd": [
+     32.9181,
+     119.7102
+    ]
+   },
+   "baseline_draft": {
+    "records": 50329,
+    "blocks": 750,
+    "batches": 4544,
+    "variant": "baseline",
+    "phase": "draft",
+    "model": "deepseek-v4-pro",
+    "input_tokens": [
+     9238486,
+     47699758
+    ],
+    "output_tokens": [
+     1209304,
+     5946908
+    ],
+    "peak_usd": [
+     16.9836,
+     86.5134
+    ]
+   }
+  }
+ },
+ "held": 1636,
+ "quality": {
+  "complete_pairs": 0,
+  "locked_in_pilot": 160,
+  "flags": 0
+ },
+ "fixture_protocol_chars": 2514,
+ "pricing_date": "2026-12-01"
+}

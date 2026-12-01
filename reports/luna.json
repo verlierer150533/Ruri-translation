@@ -1,0 +1,41 @@
+{
+ "keys": 385,
+ "legacy_keys": 443,
+ "legacy_unexported": 66,
+ "conflicting_keys": 0,
+ "partly_untranslated_contexts": 42,
+ "game_hook_records": 2,
+ "tests": [
+  {
+   "id": 1,
+   "hook": "今今日日かからら、、俺俺ははここののママンンシショョンンのの一一室室をを借借りり、、そそここでで暮暮ららすす事事ににななっってていいるる。。",
+   "source": "今日から、俺はこのマンションの一室を借り、そこで暮らす事になっている。",
+   "filter_exact": true,
+   "hit": true,
+   "zh": "从今天起，我就要在这栋公寓里租下一间房，在这里生活了。",
+   "groups": [
+    [
+     "0064:0CD8"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "hook": "ととああるる事事情情でで、、今今ままでで暮暮ららししてていいたた家家をを売売りり払払っったた俺俺ににととっってて、、ももははやや帰帰るる所所はは無無いい。。ここここがが、、新新たたなな俺俺のの居居場場所所ととななるるののだだ。。",
+   "source": "とある事情で、今まで暮らしていた家を売り払った俺にとって、もはや帰る所は無い。ここが、新たな俺の居場所となるのだ。",
+   "filter_exact": true,
+   "hit": true,
+   "zh": "因为某些缘故，我卖掉了从前住的房子，如今已无处可归。这里，便是我今后新的栖身之所。",
+   "groups": [
+    [
+     "0064:0D20",
+     "0064:0D70"
+    ]
+   ]
+  }
+ ],
+ "unknown_falls_back": true,
+ "keys_from_attested_instruction_shape": 10,
+ "raw_pair_roundtrip_all": true,
+ "profile_game_path_loaded": true
+}

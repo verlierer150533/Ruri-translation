@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><TargetFramework>net8.0</TargetFramework><OutputType>Exe</OutputType><Nullable>enable</Nullable></PropertyGroup><ItemGroup><Compile Include="../../references/AIL_Tools/ScriptTool/*.cs" Exclude="../../references/AIL_Tools/ScriptTool/Program.cs;../../references/AIL_Tools/ScriptTool/CommandLineParser.cs"/></ItemGroup></Project>

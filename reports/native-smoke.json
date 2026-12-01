@@ -1,0 +1,26 @@
+{
+ "jobs": [
+  {
+   "id": "6451f65219be",
+   "status": "completed",
+   "translator": "rebuildr"
+  },
+  {
+   "id": "c9aa73347572",
+   "status": "completed",
+   "translator": "rebuildr"
+  },
+  {
+   "id": "0fb6a4927854",
+   "status": "completed",
+   "translator": "rebuildr"
+  }
+ ],
+ "lines": 381,
+ "native_punctuation_changes": [
+  "0064:1722",
+  "0065:14E8"
+ ],
+ "paid_calls": 0,
+ "locked_delivery_matches": 381
+}

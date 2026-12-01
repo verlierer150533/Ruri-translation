@@ -1,0 +1,15 @@
+{
+ "game": "真・瑠璃色の雪 ～ふりむけば隣に～",
+ "hook": [
+  [
+   "TextOutA",
+   "HS10@0:gdi32.dll:TextOutA"
+  ]
+ ],
+ "profile": "E:\\ｱｲﾙ\\Ruri-translation\\luna\\profile",
+ "fallback": "local sakura",
+ "fallback_port_reachable_at_setup": false,
+ "original_similarity": 50,
+ "profile_similarity": 100,
+ "original_luna_settings_written": false
+}

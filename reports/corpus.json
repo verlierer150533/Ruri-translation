@@ -1,0 +1,28 @@
+{
+ "archive_sha256": "4e6a477660c3b01573797d15166cd9aff9885fe947981181f9f12e9ce7683ce9",
+ "slots": 836,
+ "verified_payloads": 763,
+ "blocks_with_text": 754,
+ "records": 52346,
+ "unique": 45948,
+ "chars": 882764,
+ "locked": 381,
+ "sample": 720,
+ "sample_locked": 160,
+ "labels": 43184,
+ "out_of_range_labels": 0,
+ "page_candidates": 41486,
+ "referenced_strings": 50663,
+ "categories": {
+  "system": 6,
+  "display_unattributed": 16518,
+  "menu_or_choice": 26,
+  "unresolved": 966,
+  "label_candidate": 699,
+  "name": 2087,
+  "dialogue": 32004,
+  "narration_candidate": 37,
+  "choice_candidate": 3
+ },
+ "observed_hook_coverage": "see reports/luna.json"
+}
